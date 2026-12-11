@@ -1,0 +1,454 @@
+{
+  "name": "Nuvio Custom PC Badges",
+  "version": "1.0.0",
+  "badges": [
+    {
+      "id": "container-iso",
+      "name": "ISO",
+      "category": "container",
+      "priority": 1,
+      "regex": "(?i)\\.iso\\b|(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:iso)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/container-iso.webp"
+    },
+    {
+      "id": "container-m2ts",
+      "name": "M2TS",
+      "category": "container",
+      "priority": 2,
+      "regex": "(?i)\\bm2ts\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/container-m2ts.webp"
+    },
+    {
+      "id": "container-avi",
+      "name": "AVI",
+      "category": "container",
+      "priority": 3,
+      "regex": "(?i)\\.avi\\b|(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:avi)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/container-avi.webp"
+    },
+    {
+      "id": "dynamic_range-dv",
+      "name": "Dolby Vision",
+      "category": "hdr",
+      "priority": 4,
+      "regex": "(?i)\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/dynamic_range-dv.webp"
+    },
+    {
+      "id": "subs-hardsub",
+      "name": "Hardsub",
+      "category": "audio",
+      "priority": 5,
+      "regex": "(?i)\\bhard[\\s._-]?sub(?:bed|s)?\\b|(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:hc)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/subs-hardsub.webp"
+    },
+    {
+      "id": "edition-hfr",
+      "name": "HFR",
+      "category": "edition",
+      "priority": 6,
+      "regex": "(?i)\\b(?:hfr|(?:48|60|120)fps)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-hfr.webp"
+    },
+    {
+      "id": "audio-ad",
+      "name": "Audio Description",
+      "category": "audio",
+      "priority": 7,
+      "regex": "(?i)\\baudio[\\s._-]?description\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/audio-ad.webp"
+    },
+    {
+      "id": "channels-mono",
+      "name": "Mono",
+      "category": "audio",
+      "priority": 8,
+      "regex": "(?i)^(?=.*(?:(?:aac|e?ac-?3|ddp?|dd\\+|opus|flac|mp3|l?pcm|dts|truehd|atmos|vorbis)[\\s._-]?1[. ]0(?![0-9])|\\bmono\\b))(?!.*(?:[^0-9][78][. ][01](?![0-9])|\\b8ch\\b))(?!.*(?:[^0-9]6[. ][01](?![0-9])|\\b7ch\\b))(?!.*(?:[^0-9]5[. ][01](?![0-9])|\\b6ch\\b))(?!.*(?:(?:aac|e?ac-?3|ddp?|dd\\+|opus|flac|mp3|l?pcm|dts|truehd|atmos|vorbis)[\\s._-]?2[. ]0(?![0-9])|\\bstereo\\b|\\b2ch\\b))",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/channels-mono.webp"
+    },
+    {
+      "id": "edition-imax_enhanced",
+      "name": "IMAX Enhanced",
+      "category": "edition",
+      "priority": 9,
+      "regex": "(?i)\\bimax[\\s._-]?enhanced\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-imax_enhanced.webp"
+    },
+    {
+      "id": "edition-imax",
+      "name": "IMAX",
+      "category": "edition",
+      "priority": 10,
+      "regex": "(?i)^(?=.*\\bimax\\b)(?!.*\\bimax[\\s._-]?enhanced\\b)",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-imax.webp"
+    },
+    {
+      "id": "edition-open_matte",
+      "name": "Open Matte",
+      "category": "edition",
+      "priority": 11,
+      "regex": "(?i)\\bopen[\\s._-]?matte\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-open_matte.webp"
+    },
+    {
+      "id": "edition-criterion",
+      "name": "Criterion",
+      "category": "edition",
+      "priority": 12,
+      "regex": "(?i)(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\bcriterion\\b(?![\\s._-]?channel)",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-criterion.webp"
+    },
+    {
+      "id": "edition-hybrid",
+      "name": "Hybrid",
+      "category": "edition",
+      "priority": 13,
+      "regex": "(?i)(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:hybrid)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-hybrid.webp"
+    },
+    {
+      "id": "edition-proper",
+      "name": "Proper Repack",
+      "category": "edition",
+      "priority": 14,
+      "regex": "(?i)(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:proper|repack|rerip)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-proper.webp"
+    },
+    {
+      "id": "edition-remastered",
+      "name": "Remastered",
+      "category": "edition",
+      "priority": 15,
+      "regex": "(?i)(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:remaster(?:ed)?)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-remastered.webp"
+    },
+    {
+      "id": "edition-directors_cut",
+      "name": "Director's Cut",
+      "category": "edition",
+      "priority": 16,
+      "regex": "(?i)\\bdirector'?s?[\\s._-]?cut\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-directors_cut.webp"
+    },
+    {
+      "id": "edition-extended",
+      "name": "Extended",
+      "category": "edition",
+      "priority": 17,
+      "regex": "(?i)(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:extended)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-extended.webp"
+    },
+    {
+      "id": "edition-unrated",
+      "name": "Unrated",
+      "category": "edition",
+      "priority": 18,
+      "regex": "(?i)(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:unrated|uncut)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-unrated.webp"
+    },
+    {
+      "id": "edition-special",
+      "name": "Special Edition",
+      "category": "edition",
+      "priority": 19,
+      "regex": "(?i)\\bspecial[\\s._-]?edition\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/edition-special.webp"
+    },
+    {
+      "id": "torbox-cached",
+      "name": "TorBox Cached",
+      "category": "debrid",
+      "priority": 20,
+      "regex": "(?i)\\[(?:rd|ad|pm|tb|dl|ed|oc|pp|dr|pk)\\s?(?:\\+|⚡)|\\b(?:rd|ad|pm|tb)\\s?⚡",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/torbox-cached.webp"
+    },
+    {
+      "id": "lang-rus",
+      "name": "Russian",
+      "category": "language",
+      "priority": 21,
+      "regex": "(?i)(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:russian|rus)\\b|🇷🇺",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/lang-rus.webp"
+    },
+    {
+      "id": "lang-eng",
+      "name": "English",
+      "category": "language",
+      "priority": 22,
+      "regex": "(?i)(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:english|eng)\\b|🇬🇧|🇺🇸",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/lang-eng.webp"
+    },
+    {
+      "id": "lang-cze",
+      "name": "Czech",
+      "category": "language",
+      "priority": 23,
+      "regex": "(?i)(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:czech|cze|ces)\\b|🇨🇿",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/lang-cze.webp"
+    },
+    {
+      "id": "audio-multi",
+      "name": "Multi Audio",
+      "category": "audio",
+      "priority": 24,
+      "regex": "(?i)\\bmulti(?:[\\s._-]?(?:audio|lang(?:uage)?s?))?\\b(?![\\s._-]?subs?\\b)|\\bdual[\\s._-]?(?:audio|lang(?:uage)?s?)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/audio-multi.webp"
+    },
+    {
+      "id": "subs-multi",
+      "name": "Multi Subs",
+      "category": "audio",
+      "priority": 25,
+      "regex": "(?i)\\bmulti[\\s._-]?subs?\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/subs-multi.webp"
+    },
+    {
+      "id": "subs-cc",
+      "name": "CC / SDH",
+      "category": "audio",
+      "priority": 26,
+      "regex": "(?i)(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?(?<![a-z0-9.])(?:sdh|cc)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/subs-cc.webp"
+    },
+    {
+      "id": "resolution-4k_uhd",
+      "name": "4K",
+      "category": "resolution",
+      "priority": 27,
+      "regex": "(?i)^(?=.*(?:2160[pi]?|4k|uhd|ultra[\\s._-]?hd))(?!.*(?:1080[pi]?|720[pi]?|\\b8k\\b|4320[pi]?))",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/resolution-4k(UHD).webp"
+    },
+    {
+      "id": "resolution-1440p_qhd",
+      "name": "1440p",
+      "category": "resolution",
+      "priority": 28,
+      "regex": "(?i)^(?=.*(?:1440[pi]?|2560x1440|qhd))(?!.*(?:2160[pi]?|4k|uhd|ultra[\\s._-]?hd))",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/resolution-1440p(QHD).webp"
+    },
+    {
+      "id": "resolution-1080p_fhd",
+      "name": "1080p",
+      "category": "resolution",
+      "priority": 29,
+      "regex": "(?i)\\b(?:1080[pi]|1920x1080)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/resolution-1080p(FHD).webp"
+    },
+    {
+      "id": "resolution-720p_hd",
+      "name": "720p",
+      "category": "resolution",
+      "priority": 30,
+      "regex": "(?i)\\b(?:720[pi]|1280x720)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/resolution-720p(HD).webp"
+    },
+    {
+      "id": "source-remux",
+      "name": "Remux",
+      "category": "source",
+      "priority": 31,
+      "regex": "(?i)\\b(?:bd|br|uhd)?remux\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/source-remux.webp"
+    },
+    {
+      "id": "source-bluray",
+      "name": "Blu-Ray",
+      "category": "source",
+      "priority": 32,
+      "regex": "(?i)^(?=.*(?:blu[\\s._-]?ray|\\b(?:bd|br)[\\s._-]?rip\\b))(?!.*remux)",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/source-bluray.webp"
+    },
+    {
+      "id": "source-webdl",
+      "name": "WEB-DL",
+      "category": "source",
+      "priority": 33,
+      "regex": "(?i)\\b(?:web[-_. ]?dl|webdl)\\b|(?<![a-z0-9])web(?=[\\s._-]+(?:h[\\s._-]?26[45]|x26[45]|hevc|avc|av1|vp9|ddp|dd\\+?|e?ac-?3|aac|opus|flac|atmos|dv|dovi|hdr|sdr|\\d{3,4}p)\\b)|(?<=\\d{3,4}[pi][\\s._-])web(?![-_. ]?(?:rip|dl)\\b)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/source-webdl.webp"
+    },
+    {
+      "id": "source-webrip",
+      "name": "WEBRip",
+      "category": "source",
+      "priority": 34,
+      "regex": "(?i)\\bweb[-_. ]?rip\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/source-webrip.webp"
+    },
+    {
+      "id": "dynamic_range-hdr10plus",
+      "name": "HDR10+",
+      "category": "hdr",
+      "priority": 35,
+      "regex": "(?i)^(?=.*hdr[\\s._-]?10[\\s._-]?(?:\\+|(?:plus|p)\\b))(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b)",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/dynamic_range-hdr10plus.webp"
+    },
+    {
+      "id": "dynamic_range-hdr",
+      "name": "HDR",
+      "category": "hdr",
+      "priority": 36,
+      "regex": "(?i)^(?=.*(?:hdr[\\s._-]?10(?![\\s._-]?bits?\\b)|\\bhdr\\b))(?!.*hdr[\\s._-]?10[\\s._-]?(?:\\+|(?:plus|p)\\b))(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b)",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/dynamic_range-hdr.webp"
+    },
+    {
+      "id": "dynamic_range-hlg",
+      "name": "HLG",
+      "category": "hdr",
+      "priority": 37,
+      "regex": "(?i)^(?=.*\\bhlg\\b)(?!.*hdr[\\s._-]?10[\\s._-]?(?:\\+|(?:plus|p)\\b))(?!.*hdr[\\s._-]?10(?![\\s._-]?bits?\\b))(?!.*\\bhdr\\b)(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b)",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/dynamic_range-hlg.webp"
+    },
+    {
+      "id": "dynamic_range-10bit",
+      "name": "10-bit",
+      "category": "hdr",
+      "priority": 38,
+      "regex": "(?i)^(?=.*(?:\\b10[\\s._-]?bits?\\b|\\bhi10p?\\b))(?!.*(?:hdr[\\s._-]?10[\\s._-]?(?:\\+|(?:plus|p)\\b)|hdr[\\s._-]?10(?![\\s._-]?bits?\\b)|\\bhdr\\b|\\bhlg\\b))(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b)",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/dynamic_range-10bit.webp"
+    },
+    {
+      "id": "dynamic_range-sdr",
+      "name": "SDR",
+      "category": "hdr",
+      "priority": 39,
+      "regex": "(?i)^(?=.*\\bsdr\\b)(?!.*(?:hdr[\\s._-]?10[\\s._-]?(?:\\+|(?:plus|p)\\b)|hdr[\\s._-]?10(?![\\s._-]?bits?\\b)|\\bhdr\\b|\\bhlg\\b))(?!.*(?:\\b10[\\s._-]?bits?\\b|\\bhi10p?\\b))(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b)",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/dynamic_range-sdr.webp"
+    },
+    {
+      "id": "sound-truehd",
+      "name": "TrueHD",
+      "category": "audio",
+      "priority": 40,
+      "regex": "(?i)\\btrue[\\s._-]?hd(?![a-z])",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-truehd.webp"
+    },
+    {
+      "id": "sound-dts-hd_ma",
+      "name": "DTS-HD MA",
+      "category": "audio",
+      "priority": 41,
+      "regex": "(?i)\\bdts[-_. ]?(?:hd[-_. ]?)?(?:ma|master[-_. ]?audio)(?![a-z])",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-dts-hd_ma.webp"
+    },
+    {
+      "id": "sound-dts-hd",
+      "name": "DTS-HD",
+      "category": "audio",
+      "priority": 42,
+      "regex": "(?i)^(?=.*\\bdts[-_. ]?hd(?![a-z]))(?!.*\\bdts[-_. ]?(?:hd[-_. ]?)?(?:ma|master[-_. ]?audio)(?![a-z]))",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-dts-hd.webp"
+    },
+    {
+      "id": "sound-dts_x",
+      "name": "DTS:X",
+      "category": "audio",
+      "priority": 43,
+      "regex": "(?i)\\bdts[-_.: ]?x(?![a-z])",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-dts_x.webp"
+    },
+    {
+      "id": "sound-atmos",
+      "name": "Atmos",
+      "category": "audio",
+      "priority": 44,
+      "regex": "(?i)\\batmos(?![a-z])",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-atmos.webp"
+    },
+    {
+      "id": "sound-lpcm",
+      "name": "LPCM",
+      "category": "audio",
+      "priority": 45,
+      "regex": "(?i)\\bl?pcm(?![a-z])",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-lpcm.webp"
+    },
+    {
+      "id": "sound-flac",
+      "name": "FLAC",
+      "category": "audio",
+      "priority": 46,
+      "regex": "(?i)\\bflac(?![a-z])",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-flac.webp"
+    },
+    {
+      "id": "sound-dts",
+      "name": "DTS",
+      "category": "audio",
+      "priority": 47,
+      "regex": "(?i)^(?=.*\\bdts(?![a-z]))(?!.*\\bdts[-_. ]?es(?![a-z]))(?!.*\\bdts[-_. ]?hd(?![a-z]))(?!.*\\bdts[-_. ]?(?:hd[-_. ]?)?(?:ma|master[-_. ]?audio)(?![a-z]))(?!.*\\bdts[-_.: ]?x(?![a-z]))",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-dts.webp"
+    },
+    {
+      "id": "sound-ddplus",
+      "name": "DD+",
+      "category": "audio",
+      "priority": 48,
+      "regex": "(?i)^(?=.*(?:\\bddp|\\bdd\\+|\\bdd[\\s._-]?plus\\b|\\be-?ac-?3\\b|\\bdolby[\\s._-]?digital[\\s._-]?(?:plus|\\+)))(?!.*\\btrue[\\s._-]?hd(?![a-z]))",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-ddplus.webp"
+    },
+    {
+      "id": "sound-dd",
+      "name": "DD",
+      "category": "audio",
+      "priority": 49,
+      "regex": "(?i)^(?=.*(?:\\bdd(?![+p]|[\\s._-]?plus\\b)(?:[\\s._-]?[1-7][\\s._][01])?(?![0-9])\\b|\\bac-?3\\b|\\bdolby[\\s._-]?digital\\b(?![\\s._-]?(?:plus|\\+))))(?!.*(?:\\bddp|\\bdd\\+|\\bdd[\\s._-]?plus\\b|\\be-?ac-?3\\b|\\bdolby[\\s._-]?digital[\\s._-]?(?:plus|\\+)))(?!.*\\btrue[\\s._-]?hd(?![a-z]))",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-dd.webp"
+    },
+    {
+      "id": "sound-aac",
+      "name": "AAC",
+      "category": "audio",
+      "priority": 50,
+      "regex": "(?i)^(?=.*\\b(?:aac|qaac)(?![a-z]))(?!.*(?:\\batmos(?![a-z])|\\btrue[\\s._-]?hd(?![a-z])|(?:\\bddp|\\bdd\\+|\\bdd[\\s._-]?plus\\b|\\be-?ac-?3\\b|\\bdolby[\\s._-]?digital[\\s._-]?(?:plus|\\+))|(?:\\bdd(?![+p]|[\\s._-]?plus\\b)(?:[\\s._-]?[1-7][\\s._][01])?(?![0-9])\\b|\\bac-?3\\b|\\bdolby[\\s._-]?digital\\b(?![\\s._-]?(?:plus|\\+)))|\\bdts[-_.: ]?x(?![a-z])|\\bdts[-_. ]?(?:hd[-_. ]?)?(?:ma|master[-_. ]?audio)(?![a-z])|\\bdts[-_. ]?hd(?![a-z])|\\bdts[-_. ]?es(?![a-z])|\\bdts(?![a-z])|\\bflac(?![a-z])))(?!.*\\bopus(?![a-z]))",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-aac.webp"
+    },
+    {
+      "id": "sound-opus",
+      "name": "Opus",
+      "category": "audio",
+      "priority": 51,
+      "regex": "(?i)^(?=.*\\bopus(?![a-z]))(?!.*(?:\\batmos(?![a-z])|\\btrue[\\s._-]?hd(?![a-z])|(?:\\bddp|\\bdd\\+|\\bdd[\\s._-]?plus\\b|\\be-?ac-?3\\b|\\bdolby[\\s._-]?digital[\\s._-]?(?:plus|\\+))|(?:\\bdd(?![+p]|[\\s._-]?plus\\b)(?:[\\s._-]?[1-7][\\s._][01])?(?![0-9])\\b|\\bac-?3\\b|\\bdolby[\\s._-]?digital\\b(?![\\s._-]?(?:plus|\\+)))|\\bdts[-_.: ]?x(?![a-z])|\\bdts[-_. ]?(?:hd[-_. ]?)?(?:ma|master[-_. ]?audio)(?![a-z])|\\bdts[-_. ]?hd(?![a-z])|\\bdts[-_. ]?es(?![a-z])|\\bdts(?![a-z])|\\bflac(?![a-z])))",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/sound-opus.webp"
+    },
+    {
+      "id": "codec-av1",
+      "name": "AV1",
+      "category": "codec",
+      "priority": 52,
+      "regex": "(?i)\\bav1\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/codec-av1.webp"
+    },
+    {
+      "id": "codec-hevc_h_265",
+      "name": "HEVC",
+      "category": "codec",
+      "priority": 53,
+      "regex": "(?i)\\b(?:x265|h[\\s._-]?265|hevc)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/codec-hevc(h.265).webp"
+    },
+    {
+      "id": "codec-vvc_h_266",
+      "name": "VVC",
+      "category": "codec",
+      "priority": 54,
+      "regex": "(?i)\\b(?:vvc|h[._-]?266|x266)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/codec-vvc(h.266).webp"
+    },
+    {
+      "id": "codec-vp9",
+      "name": "VP9",
+      "category": "codec",
+      "priority": 55,
+      "regex": "(?i)\\bvp9\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/codec-vp9.webp"
+    },
+    {
+      "id": "codec-avc_h_264",
+      "name": "AVC",
+      "category": "codec",
+      "priority": 56,
+      "regex": "(?i)\\b(?:x264|h[\\s._-]?264|avc)\\b",
+      "url": "https://cdn.jsdelivr.net/gh/ogassav/media-badges@main/pc/codec-avc(h.264).webp"
+    }
+  ]
+}
